@@ -1,4 +1,7 @@
 # GMMKStandby
+[![Download](https://img.shields.io/badge/Download-v1.1-orange?style=for-the-badge&logo=github)](https://github.com/zedbg/GMMKStandby/releases/tag/v1.1)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Experimental-yellow?style=for-the-badge)
 
 A Windows tray utility for the wired Glorious GMMK 3 HE 100% ANSI keyboard. It restores the legacy idle timer so the keyboard can turn off its own lighting after inactivity.
 
