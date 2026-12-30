@@ -7,6 +7,9 @@ A Windows tray utility for the wired Glorious GMMK 3 HE 100% ANSI keyboard. It r
 > [!WARNING]
 > **Use at your own risk. Review the [source](GMMKStandby.cs), [theme code](Theme.cs) and [build script](Build.cmd) before running them.** This utility communicates directly with your keyboard. Timer changes may persist in flash. Exit the app before a firmware update.
 
+## Preview
+
+![GMMKStandby v1.1](screenshot.png)
 [Changelog](CHANGELOG.md) · [Build instructions](#installation-and-upgrade)
 
 Unofficial community utility. No affiliation with or endorsement by Glorious.
