@@ -127,3 +127,10 @@ data loss, configuration changes or other consequences
 arising from the use of this software.
 
 **USE AT YOUR OWN RISK.**
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Copyright © 2026 zedbg
