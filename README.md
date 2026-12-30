@@ -94,3 +94,36 @@ This leaves the current keyboard timer intact.
 The window, confirmation dialogs and tray menu follow Windows app mode.
 A change can take up to five seconds. Native Windows elements such as
 system error dialogs and title bars may vary by Windows build.
+
+---
+
+## Legal Disclaimer
+
+GMMKStandby is an independent, unofficial, non-commercial
+community project.
+
+This software is not affiliated with, sponsored by,
+endorsed by or supported by Glorious LLC.
+
+All trademarks, product names and brand names belong to
+their respective owners and are used solely for
+identification and compatibility purposes.
+
+This project does not distribute Glorious CORE,
+proprietary firmware or original Glorious software files.
+
+This software is provided "AS IS", without warranty
+of any kind, express or implied.
+
+It communicates directly with compatible hardware through
+USB HID commands and may modify persistent device settings.
+
+Users are strongly encouraged to review the source code
+and compile the application themselves before use.
+
+To the maximum extent permitted by applicable law,
+the author assumes no liability for hardware damage,
+data loss, configuration changes or other consequences
+arising from the use of this software.
+
+**USE AT YOUR OWN RISK.**
