@@ -10,6 +10,7 @@ A Windows tray utility for the wired Glorious GMMK 3 HE 100% ANSI keyboard. It r
 ## Preview
 
 ![GMMKStandby v1.1](screenshot.png)
+
 [Changelog](CHANGELOG.md) · [Build instructions](#installation-and-upgrade)
 
 Unofficial community utility. No affiliation with or endorsement by Glorious.
